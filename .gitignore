@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model artifacts
+models/*.joblib
+models/*.pkl
+models/*.json
+
+# Reports generated locally
+reports/*
+
+# Full dataset (keep the small learning sample in Git)
+data/WA_Fn-UseC_-Telco-Customer-Churn.csv
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Secrets
+.env
+*.env
