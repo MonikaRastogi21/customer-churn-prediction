@@ -140,6 +140,17 @@ main
          ├── commit changes
          ├── push branch
          └── create Pull Request
+
+## Model Development
+
+Current models:
+- Logistic Regression
+- Random Forest
+
+Future improvements:
+- Hyperparameter tuning
+- XGBoost
+- Feature importance analysis
 ```
 
 ## Important data note
